@@ -1,0 +1,391 @@
+{
+ "items": [
+  {
+   "id": "fe233155c1e344eb87f2d074cc571f92",
+   "sku": "MC-00001",
+   "status": "sold",
+   "name": "Harley Davidson Denton TX Long Sleeve",
+   "brand": "Harley Davidson",
+   "size": "XL",
+   "kind": "tops",
+   "analysis": {
+    "attributes": {
+     "brand": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Harley Davidson"
+     },
+     "color": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Blue"
+     },
+     "condition": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Faded, no holes"
+     },
+     "country_of_manufacture": {
+      "confidence": "unknown",
+      "evidence": "not visible",
+      "value": null
+     },
+     "era": {
+      "confidence": "low",
+      "evidence": "tag style",
+      "value": "2000s"
+     },
+     "gender": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Men"
+     },
+     "item_type": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Long Sleeve T-Shirt"
+     },
+     "material": {
+      "confidence": "unknown",
+      "evidence": "not visible",
+      "value": null
+     },
+     "model": {
+      "confidence": "unknown",
+      "evidence": "not visible",
+      "value": null
+     },
+     "product_name": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Denton County Texas"
+     },
+     "rarity": {
+      "confidence": "unknown",
+      "evidence": "not visible",
+      "value": null
+     },
+     "style": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "Biker"
+     },
+     "tagged_size": {
+      "confidence": "high",
+      "evidence": "tag",
+      "value": "XL"
+     }
+    },
+    "cover_photo_index": 0,
+    "flaws": [],
+    "graphics": [
+     "eagle back graphic"
+    ],
+    "is_clothing": true,
+    "manufacturing_details": [],
+    "measurement_kind": "tops",
+    "questions": [
+     {
+      "field": "era",
+      "question": "Is the era '2000s' correct?"
+     }
+    ],
+    "short_name": "Harley Davidson Denton TX Long Sleeve",
+    "suggested_measurement_fields": [],
+    "tag_details": [
+     "XL tag"
+    ],
+    "tape_measurements": [],
+    "vintage_characteristics": [
+     "faded wash"
+    ]
+   },
+   "template": [
+    {
+     "name": "Pit to Pit",
+     "required": true
+    },
+    {
+     "name": "Length",
+     "required": true
+    },
+    {
+     "name": "Sleeve Length",
+     "required": false
+    }
+   ],
+   "measurements": {
+    "skipped": false,
+    "unit": "in",
+    "values": [
+     {
+      "name": "Pit to Pit",
+      "value": 24.0
+     },
+     {
+      "name": "Length",
+      "value": 29.5
+     }
+    ]
+   },
+   "ebay": {
+    "aspects": {
+     "Brand": "Harley Davidson",
+     "Size": "XL"
+    },
+    "category_id": "15687",
+    "category_name": "Men > T-Shirts",
+    "category_query": "mens graphic t-shirt",
+    "condition": "pre_owned_good",
+    "condition_note": null,
+    "description": "This Harley Davidson long sleeve features a faded blue wash and a large eagle back graphic.",
+    "price": 47.0,
+    "price_source": "active_listings",
+    "title": "Vintage Y2K Harley Davidson Denton County Texas Eagle Long Sleeve T-Shirt Blue"
+   },
+   "depop": {
+    "age": [
+     "y2k"
+    ],
+    "body": "Vintage Harley Davidson long sleeve with a faded blue wash. Tagged XL.",
+    "colour": [
+     "blue"
+    ],
+    "condition": "used_good",
+    "department": "menswear",
+    "hashtags": [
+     "#HarleyDavidson",
+     "#Vintage",
+     "#Y2K",
+     "#Biker",
+     "#Faded"
+    ],
+    "price": 38.0,
+    "price_source": "depop_prediction",
+    "product_type": "tshirts",
+    "product_type_resolved": true,
+    "size_id": 10,
+    "size_set_id": 52,
+    "source": [
+     "vintage"
+    ],
+    "style": [
+     "biker"
+    ],
+    "title": "Vintage Y2K Harley Davidson Denton County Texas Blue Long Sleeve Shirt XL"
+   },
+   "pricing": {
+    "active_comps": [
+     {
+      "condition": null,
+      "currency": "USD",
+      "kind": "active",
+      "match": "exact",
+      "price": 40.0,
+      "relevance": 1.0,
+      "source": "ebay",
+      "title": "Harley Davidson Denton Texas long sleeve 0",
+      "url": "https://www.ebay.com/itm/0"
+     },
+     {
+      "condition": null,
+      "currency": "USD",
+      "kind": "active",
+      "match": "exact",
+      "price": 50.0,
+      "relevance": 1.0,
+      "source": "ebay",
+      "title": "Harley Davidson Denton Texas long sleeve 1",
+      "url": "https://www.ebay.com/itm/1"
+     },
+     {
+      "condition": null,
+      "currency": "USD",
+      "kind": "active",
+      "match": "exact",
+      "price": 60.0,
+      "relevance": 1.0,
+      "source": "ebay",
+      "title": "Harley Davidson Denton Texas long sleeve 2",
+      "url": "https://www.ebay.com/itm/2"
+     },
+     {
+      "condition": null,
+      "currency": "USD",
+      "kind": "active",
+      "match": "exact",
+      "price": 70.0,
+      "relevance": 1.0,
+      "source": "ebay",
+      "title": "Harley Davidson Denton Texas long sleeve 3",
+      "url": "https://www.ebay.com/itm/3"
+     }
+    ],
+    "ai_estimate": {
+     "confidence": "medium",
+     "high": 65.0,
+     "label": "AI estimate, not verified sales data",
+     "low": 30.0,
+     "reasoning": "Typical for the brand.",
+     "typical": 45.0
+    },
+    "basis": "active_listings",
+    "currency": "USD",
+    "depop": {
+     "balanced": 38.0,
+     "high": 52.0,
+     "low": 28.0,
+     "similar_sold": [
+      {
+       "brand": "Harley Davidson",
+       "condition": "used_good",
+       "currency": "USD",
+       "image": null,
+       "kind": "sold",
+       "price": 40.0,
+       "source": "depop"
+      }
+     ]
+    },
+    "links": {
+     "depop_search": "https://www.depop.com/search/?q=harley+davidson+denton+texas+long+sleeve",
+     "ebay_active_search": "https://www.ebay.com/sch/i.html?_nkw=harley+davidson+denton+texas+long+sleeve",
+     "ebay_sold_search": "https://www.ebay.com/sch/i.html?_nkw=harley+davidson+denton+texas+long+sleeve&LH_Sold=1&LH_Complete=1"
+    },
+    "notes": [
+     "Verified eBay sold prices need eBay's Marketplace Insights API (approval required). Use the sold-search link to check sold listings yourself."
+    ],
+    "query": "harley davidson denton texas long sleeve",
+    "recommended": {
+     "depop": {
+      "basis": "depop_prediction",
+      "estimated_fees": {
+       "market": 1.7,
+       "max": 2.17,
+       "quick": 1.37
+      },
+      "estimated_profit": {
+       "market": 36.3,
+       "max": 49.83,
+       "quick": 26.63
+      },
+      "market": 38.0,
+      "max": 52.0,
+      "quick": 28.0,
+      "verified": true
+     },
+     "ebay": {
+      "basis": "active_listings",
+      "estimated_fees": {
+       "market": 6.79,
+       "max": 7.88,
+       "quick": 5.57
+      },
+      "estimated_profit": {
+       "market": 40.21,
+       "max": 47.12,
+       "quick": 32.43
+      },
+      "market": 47.0,
+      "max": 55.0,
+      "quick": 38.0,
+      "verified": false
+     }
+    },
+    "researched_at": "2026-12-12T23:39:50Z",
+    "sold_comps": [],
+    "stats": {
+     "active_count": 4,
+     "active_median": 55.0,
+     "exact_sold_count": 0,
+     "rarity": null,
+     "sold_average": null,
+     "sold_count": 0,
+     "sold_median": null,
+     "trend": null
+    }
+   },
+   "purchase_cost": 8.0,
+   "storage_location": null,
+   "notes": null,
+   "scheduled_at": null,
+   "scheduled_marketplaces": null,
+   "created_at": "2026-12-12T23:39:50Z",
+   "updated_at": "2026-12-12T23:39:50Z",
+   "listed_at": "2026-12-12T23:39:50Z",
+   "sold_at": "2026-12-10T10:00:00Z",
+   "sold_price": 48.0,
+   "sold_platform": "ebay",
+   "fees": 6.5,
+   "shipping_cost": null,
+   "fees_confirmed": true,
+   "photos": [
+    {
+     "id": "b4622128f75f4d709054fffc1c245562",
+     "item_id": "fe233155c1e344eb87f2d074cc571f92",
+     "position": 0,
+     "url": "https://example.test/public/img/fuHul6PHO_EeDbxfL1Lqy9ZewhWRPlzR.jpg",
+     "width": 640,
+     "height": 480,
+     "sha256": "4069cac3e7fed7b83671ea3296196867d1fe81ded11b65f5c8ec790f2b7cbf21",
+     "dhash": "d0d0d0d0d0d0d0d0"
+    },
+    {
+     "id": "fa12cfad9555442285805281d743818a",
+     "item_id": "fe233155c1e344eb87f2d074cc571f92",
+     "position": 1,
+     "url": "https://example.test/public/img/BvnNsLobbaghVXG5CaJiesszao19SuHz.jpg",
+     "width": 640,
+     "height": 480,
+     "sha256": "5f15fa80741169326d548c5214e830634df1e4ba2fd71c356154e36db13e2be0",
+     "dhash": "6868686868686868"
+    }
+   ],
+   "listings": [
+    {
+     "marketplace": "depop",
+     "state": "ended",
+     "mode": "api",
+     "external_id": "55",
+     "url": "https://www.depop.com/products/item-mc-00001/",
+     "error": null,
+     "price": 38.0,
+     "updated_at": "2026-12-12T23:39:50Z"
+    },
+    {
+     "marketplace": "ebay",
+     "state": "sold",
+     "mode": "api",
+     "external_id": "1101",
+     "url": "https://www.ebay.com/itm/1101",
+     "error": null,
+     "price": 47.0,
+     "updated_at": "2026-12-12T23:39:50Z"
+    }
+   ],
+   "rendered": {
+    "ebay": {
+     "title": "Vintage Y2K Harley Davidson Denton County Texas Eagle Long Sleeve T-Shirt Blue",
+     "description": "This Harley Davidson long sleeve features a faded blue wash and a large eagle back graphic.\n\nMeasurements:\nPit to Pit: 24\"\nLength: 29.5\"",
+     "description_html": "<p>This Harley Davidson long sleeve features a faded blue wash and a large eagle back graphic.</p><p>Measurements:<br>Pit to Pit: 24&quot;<br>Length: 29.5&quot;</p>"
+    },
+    "depop": {
+     "title": "Vintage Y2K Harley Davidson Denton County Texas Blue Long Sleeve Shirt XL",
+     "description": "Vintage Y2K Harley Davidson Denton County Texas Blue Long Sleeve Shirt XL\nPit to Pit: 24\"\nLength: 29.5\"\n\nVintage Harley Davidson long sleeve with a faded blue wash. Tagged XL.\n\n#HarleyDavidson #Vintage #Y2K #Biker #Faded"
+    }
+   },
+   "problems": {
+    "ebay": [],
+    "depop": []
+   },
+   "days_listed": 0,
+   "profit": {
+    "amount": 33.5,
+    "estimated": false,
+    "fees": 6.5,
+    "shipping": 0.0,
+    "cost": 8.0
+   }
+  }
+ ]
+}

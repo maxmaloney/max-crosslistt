@@ -1,0 +1,10 @@
+openai>=3.68,<4
+anthropic>=2.20,<3
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pillow>=10.4
+cryptography>=43
+PyJWT>=2.9
+httpx[http2]>=0.27
+pydantic-settings>=2.4

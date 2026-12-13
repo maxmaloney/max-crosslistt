@@ -1,0 +1,32 @@
+{
+ "ai": {
+  "signed_in": false,
+  "needs_sign_in": false,
+  "email": null,
+  "signed_in_at": null,
+  "mode": "none",
+  "model": "gpt-6.2-sol"
+ },
+ "integrations": [
+  {
+   "marketplace": "ebay",
+   "name": "eBay",
+   "configured": true,
+   "connected": true,
+   "mode": "api",
+   "detail": "Connected. Listings publish automatically.",
+   "manual_sell_url": "https://www.ebay.com/sl/sell"
+  },
+  {
+   "marketplace": "depop",
+   "name": "Depop",
+   "configured": true,
+   "connected": true,
+   "mode": "api",
+   "detail": "Connected. Listings publish automatically.",
+   "manual_sell_url": "https://www.depop.com/products/create/"
+  }
+ ],
+ "depop_taxonomy_loaded": true,
+ "ebay_sold_data": false
+}

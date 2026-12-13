@@ -1,0 +1,33 @@
+# Builds and tests the iPhone app on a GitHub-hosted Mac. No Mac of your own is needed.
+# This job does not sign the app; see ios-testflight.yml for installable builds.
+name: iOS build
+on:
+  push:
+    paths: ["ios/**", ".github/workflows/ios.yml"]
+  pull_request:
+    paths: ["ios/**"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Xcode project
+        working-directory: ios
+        run: |
+          brew install xcodegen
+          xcodegen generate
+      - name: Build and test (simulator, unsigned)
+        working-directory: ios
+        run: |
+          set -o pipefail
+          DEVICE=$(xcrun simctl list devices available | grep -m1 -oE "iPhone [0-9]+( Pro)?( Max)?" || echo "iPhone 16")
+          xcodebuild test \
+            -project MaxCrosslist.xcodeproj -scheme MaxCrosslist \
+            -destination "platform=iOS Simulator,name=${DEVICE}" \
+            CODE_SIGNING_ALLOWED=NO | tee build.log | tail -n 60
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-log
+          path: ios/build.log

@@ -1,0 +1,122 @@
+# XcodeGen project definition. Generate the Xcode project with:  xcodegen generate
+# (the cloud build does this automatically; see docs/BUILD-IOS.md)
+#
+# Before your first signed build, change these three things to values of your own:
+#   1. DEVELOPMENT_TEAM          - your Apple Developer Team ID
+#   2. the bundle identifiers     - must be globally unique (e.g. com.yourname.maxcrosslist)
+#   3. the app group              - group.<your bundle id>; also update the two Swift constants
+#                                   named `groupID` (AppState.swift and ShareViewController.swift)
+name: MaxCrosslist
+options:
+  bundleIdPrefix: com.maxcrosslist
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: "YES"
+
+targets:
+  MaxCrosslist:
+    type: application
+    platform: iOS
+    sources:
+      - path: MaxCrosslist
+    dependencies:
+      - target: ShareExtension
+    info:
+      path: MaxCrosslist/Info.plist
+      properties:
+        CFBundleDisplayName: Max Crosslist
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: Take photos of items to list them for sale.
+        NSPhotoLibraryUsageDescription: Choose photos of items to list them for sale.
+        NSPhotoLibraryAddUsageDescription: Save listing photos so you can post them in a marketplace app.
+        # Lets the app talk to a Max Crosslist server running on a PC on the same Wi-Fi (http://192.168.x.x).
+        NSLocalNetworkUsageDescription: Connect to your Max Crosslist server on your home network.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        CFBundleURLTypes:
+          - CFBundleURLName: com.maxcrosslist.app.oauth
+            CFBundleURLSchemes:
+              - maxcrosslist
+    entitlements:
+      path: MaxCrosslist/MaxCrosslist.entitlements
+      properties:
+        # Push needs a paid Apple Developer account. For a free-account sideload, delete this line.
+        aps-environment: development
+        com.apple.security.application-groups:
+          - group.com.maxcrosslist.app
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maxcrosslist.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  ShareExtension:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ShareExtension
+    info:
+      path: ShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: Max Crosslist
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsImageWithMaxCount: 50
+    entitlements:
+      path: ShareExtension/ShareExtension.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.maxcrosslist.app
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maxcrosslist.app.share
+
+  MaxCrosslistTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: MaxCrosslistTests
+    dependencies:
+      - target: MaxCrosslist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maxcrosslist.app.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/MaxCrosslist.app/MaxCrosslist
+        BUNDLE_LOADER: $(TEST_HOST)
+
+schemes:
+  MaxCrosslist:
+    build:
+      targets:
+        MaxCrosslist: all
+        MaxCrosslistTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - MaxCrosslistTests
+    archive:
+      config: Release

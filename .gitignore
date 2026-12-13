@@ -1,0 +1,18 @@
+# Secrets and local data: never commit these
+.env
+*.p8
+backend/data/
+backend/.venv/
+__pycache__/
+.pytest_cache/
+# Xcode (the project file is generated from ios/project.yml)
+ios/*.xcodeproj
+ios/build/
+ios/DerivedData/
+xcuserdata/
+.DS_Store
+ios/Payload/
+*.ipa
+
+# Empty repository GitHub Desktop created inside the project folder
+/Max Crosslist/

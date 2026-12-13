@@ -1,0 +1,60 @@
+{
+ "range": {
+  "from": null,
+  "to": null
+ },
+ "currency": "USD",
+ "revenue": 48.0,
+ "net_profit": 33.5,
+ "net_profit_confirmed": 33.5,
+ "net_profit_estimated": 0.0,
+ "sold_count": 1,
+ "active_count": 0,
+ "average_sale_price": 48.0,
+ "average_days_to_sell": 0.0,
+ "marketplace_fees": 6.5,
+ "shipping_expenses": 0.0,
+ "cost_of_goods": 8.0,
+ "inventory_value": 0,
+ "inventory_cost": 0,
+ "status_counts": {
+  "draft": 0,
+  "ready": 0,
+  "active": 0,
+  "sold": 1,
+  "unlisted": 0,
+  "failed": 0
+ },
+ "monthly": [
+  {
+   "month": "2026-12",
+   "sales": 1,
+   "revenue": 48.0,
+   "profit": 33.5
+  }
+ ],
+ "by_platform": [
+  {
+   "marketplace": "ebay",
+   "sales": 1,
+   "revenue": 48.0
+  }
+ ],
+ "top_brands": [
+  {
+   "brand": "Harley Davidson",
+   "sales": 1,
+   "revenue": 48.0
+  }
+ ],
+ "last_sync": {
+  "at": "2026-12-12T23:39:50Z",
+  "summary": {
+   "delist_retries": 0,
+   "depop": "0 new sale(s)",
+   "ebay": "1 new sale(s)",
+   "scheduled_published": 0
+  }
+ },
+ "needs_attention": []
+}
